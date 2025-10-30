@@ -1,0 +1,8 @@
+playstore:
+  engagement_minutes: 10
+  default_keyword: "productivity tools"
+  review_templates:
+    - "Testing build lag-free so far, UI feels responsive."
+    - "Battery impact minimal during QA session, nice job!"
+    - "Smooth navigation; no crashes in our {duration} minute run."
+concurrency: 50
